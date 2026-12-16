@@ -74,6 +74,18 @@ A 3-axis automated winding machine designed and built at work to manufacture RVD
 | **Gazebo** | Next: a six-wheel simulation of the steering controller |
 | **C++ for ROS 2 nodes** | Next: port the steering controller to C++ |
 
+## AI Stack — Planned Learning
+
+I plan to build practical AI skills that complement my robotics and aerospace work, starting with the foundations and progressing toward robot perception.
+
+| Area | Tools to learn | Application |
+| --- | --- | --- |
+| **Data and scientific computing** | NumPy, pandas, Matplotlib | Prepare and understand sensor and test data |
+| **Machine learning** | scikit-learn | Explore classification, regression, and equipment anomaly detection |
+| **Deep learning** | PyTorch | Learn neural networks for perception tasks |
+| **Computer vision** | OpenCV | Process camera images for robot perception |
+| **Robotics integration** | ROS 2, Gazebo | Connect perception and AI experiments to simulated robots |
+
 ## Connect
 
 - Email: [edwinjosephej007@gmail.com](mailto:edwinjosephej007@gmail.com)
